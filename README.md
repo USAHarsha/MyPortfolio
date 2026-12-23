@@ -113,6 +113,57 @@ Future Improvements
 
 Project 3:
 
+Congressional App Challenge 2024: Password Manager Application
+
+A JavaScript-based password management application built using Code.org App Lab. The application allows users to register, log in, and manage website login credentials through an interactive interface.
+
+Features
+
+- User registration and login authentication.
+- Store website names, usernames, and passwords.
+- Search saved credentials by website or username.
+- View all stored login credentials.
+- Delete saved password records.
+- Prevent duplicate usernames and website entries.
+- Interactive, event-driven user interface.
+
+Technologies Used
+
+- JavaScript
+- Code.org App Lab
+- App Lab Data Tables
+- Event-Driven Programming
+- Functions and Conditional Statements
+- Arrays and Data Filtering
+- CRUD Operations
+
+How to Run
+
+1. Open the project in Code.org App Lab.
+2. Run the application.
+3. Register a new user or log in with existing credentials.
+4. Add, search, view, or delete saved website credentials.
+
+What I Learned
+
+- Building interactive applications using JavaScript.
+- Implementing user registration and login functionality.
+- Performing CRUD operations with database records.
+- Using event handlers to manage user interactions.
+- Searching and filtering stored data.
+- Validating user input and preventing duplicate records.
+
+Future Improvements
+
+- Implement password encryption and secure authentication.
+- Add password strength validation.
+- Allow users to update existing credentials.
+- Improve search and deletion functionality.
+- Add password generation capabilities.
+- Improve the user interface and navigation.
+
+Project 4:
+
 Python Mini Game Suite
 
 A simple, interactive Python project with two games: a Number Guessing Game and a Mansion Adventure.
