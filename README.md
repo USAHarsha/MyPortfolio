@@ -1,6 +1,8 @@
 # MyPortfolio
 
-AP CSP Performance Task: Employee Database Management System
+Project 1:
+
+AP Computer Science Principles Create Performance Task: Employee Database Management System
 
 A simple, interactive Python application that allows users to manage employee records through a command-line interface.
 
@@ -53,11 +55,61 @@ Project 2:
 
 Congressional App Challenge 2025: Student Progress Tracker
 
-An interactive command-line CRUD application built in Java to manage, track, and monitor student academic performance data.
+A Java-based command-line application designed to manage student records, track academic performance, and calculate grades using Object-Oriented Programming (OOP).
 
-Features Profile Management: Add, update, view, and delete student records with automated duplicate ID protection. Academic Tracking: Append scores (0-100) dynamically to individual student profiles. Encapsulated Architecture: Utilizes Object-Oriented Programming (OOP) via Student data objects and a centralized core execution controller.
+Features
 
-Technologies Used Language: Java Data Structures: Java Collections Framework (ArrayList, List) Input Streams: java.util.Scanner
+- Add, update, and delete student records.
+- Store student IDs, names, academic levels, and subjects.
+- Prevent duplicate student IDs.
+- Add and manage student grades (0–100).
+- Automatically calculate average grades and letter grades (A–F).
+- View all students and their academic progress.
+- Interactive menu-driven interface.
+
+Technologies Used
+
+- Java
+- Object-Oriented Programming (OOP)
+- ArrayList and List Collections
+- Classes, Objects, and Encapsulation
+- Scanner for User Input
+- Conditional Statements and Loops
+
+How to Run
+
+1. Clone or download the repository.
+2. Navigate to the project directory.
+3. Compile the Java files:
+
+   ```bash
+   javac -d . Student.java StudentProgressTracker.java
+   ```
+
+4. Run the application:
+
+   ```bash
+   java congress.StudentProgressTracker
+   ```
+
+5. Select an option from the menu to manage student records.
+
+What I Learned
+
+- Applying Object-Oriented Programming principles in Java.
+- Implementing CRUD operations for student management.
+- Using ArrayLists to store and manage objects.
+- Working with constructors, getters, and setters.
+- Calculating student averages and letter grades.
+- Building interactive console applications.
+
+Future Improvements
+
+- Add persistent data storage using a database.
+- Implement input validation and exception handling.
+- Add student search functionality to the menu.
+- Generate student progress reports.
+- Develop a graphical user interface (GUI).
 
 Project 3:
 
