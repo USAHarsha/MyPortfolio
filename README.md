@@ -19,3 +19,49 @@ An interactive command-line CRUD application built in Java to manage, track, and
 Features Profile Management: Add, update, view, and delete student records with automated duplicate ID protection. Academic Tracking: Append scores (0-100) dynamically to individual student profiles. Encapsulated Architecture: Utilizes Object-Oriented Programming (OOP) via Student data objects and a centralized core execution controller.
 
 Technologies Used Language: Java Data Structures: Java Collections Framework (ArrayList, List) Input Streams: java.util.Scanner
+
+Project 3:
+
+Python Mini Game Suite
+
+A simple, interactive Python project with two games: a Number Guessing Game and a Mansion Adventure.
+
+Features:
+
+Number Guessing Game
+- Guess a random number between 1 and 100.
+- Get 7 attempts with "Too High" or "Too Low" hints.
+- Input validation and win/loss messages.
+
+Mansion Adventure
+- Explore different rooms in a spooky mansion.
+- Battle monsters using turn-based combat.
+- Collect items and manage inventory.
+- Track health points (HP) and navigate using commands.
+
+Technologies Used
+- Python 3
+- Object-Oriented Programming (OOP)
+- Dataclasses, Functions, Loops, and Dictionaries
+- Random Number Generation
+
+How to Run
+
+1. Clone or download the repository.
+2. Navigate to the project folder.
+3. Run the following command:
+
+    python main.py
+
+4. Choose a game from the main menu.
+
+What I Learned
+- Implementing game logic using Python.
+- Working with classes, objects, and dataclasses.
+- Handling user input and exceptions.
+- Building interactive command-line applications.
+
+Future Improvements
+- Add more rooms, monsters, and items.
+- Implement healing potions and weapons.
+- Add difficulty levels and a scoring system.
